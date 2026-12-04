@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Inicio de sesión</h1>
+            <form method="POST" action="/resultado2">
+                <label>Ingresa tu nombre</label><br>
+                <input type="text" name="nombre" required><br><br>
+                <label>Ingresa tu contraseña</label><br>
+                <input type="password" name="password" required><br><br>
+                <input type="submit" value="Verificar">
+            </form>
+            <p><a href="/">Volver al menú principal</a></p>
+    </div>
+</body>
+</html>
